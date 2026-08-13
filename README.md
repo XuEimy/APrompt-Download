@@ -40,13 +40,7 @@ APrompt 最重要的能力，不是让你为了使用 AI 先打开 APrompt，而
 
 ### 1. 智能选中：选中文字，能力就在旁边
 
-<p align="center">
-  <a href="assets/demos/smart-select.mp4">
-    <img src="assets/demos/smart-select-cover.png" width="100%" alt="点击播放 APrompt 智能选中外部弹窗演示">
-  </a>
-</p>
-
-<p align="center"><strong>▶ 点击画面播放真实演示</strong></p>
+https://github.com/user-attachments/assets/994a9ed3-e67b-4a72-9a23-396e1060fcac
 
 在任意 App 中拖选一段文字，APrompt 会在选区附近出现。无需先复制内容、寻找聊天窗口，再解释“我刚才选中的是什么”。
 
@@ -61,17 +55,11 @@ APrompt 最重要的能力，不是让你为了使用 AI 先打开 APrompt，而
 
 > 拖选本身就是一次明确确认。APrompt 不需要常驻偷听你的键盘内容，也不会把未选中的文本当成任务。
 
-[查看智能选中演示 MP4](assets/demos/smart-select.mp4)
+[播放器未出现？直接打开智能选中演示](https://github.com/user-attachments/assets/994a9ed3-e67b-4a72-9a23-396e1060fcac)
 
 ### 2. 智能拖拽：把参考直接拖进创作链路
 
-<p align="center">
-  <a href="assets/demos/smart-drag.mp4">
-    <img src="assets/demos/smart-drag-cover.png" width="100%" alt="点击播放 APrompt 智能拖拽外部弹窗演示">
-  </a>
-</p>
-
-<p align="center"><strong>▶ 点击画面播放真实演示</strong></p>
+https://github.com/user-attachments/assets/76cdfdd3-3925-4867-a637-59aa31450ff9
 
 把图片、视频或文件拖到屏幕边缘，APrompt 会展开外部工作台。它不是简单接收附件，而是根据素材类型进入真正可继续创作的流程。
 
@@ -82,17 +70,11 @@ APrompt 最重要的能力，不是让你为了使用 AI 先打开 APrompt，而
 
 智能拖拽适合“我手里已经有东西，但还不知道怎样把它变成下一步”的时刻。
 
-[查看智能拖拽演示 MP4](assets/demos/smart-drag.mp4)
+[播放器未出现？直接打开智能拖拽演示](https://github.com/user-attachments/assets/76cdfdd3-3925-4867-a637-59aa31450ff9)
 
 ### 3. 截图与录屏：正在发生的画面，也是参考
 
-<p align="center">
-  <a href="assets/demos/capture.mp4">
-    <img src="assets/demos/capture-cover.png" width="72%" alt="点击播放 APrompt 截图录屏外部弹窗演示">
-  </a>
-</p>
-
-<p align="center"><strong>▶ 点击画面播放真实演示</strong></p>
+https://github.com/user-attachments/assets/9d8bfc6b-f703-4ae0-8f73-744c75a82162
 
 有些参考没有下载按钮：网页上的动效、软件里的交互、正在播放的视频、屏幕上的临时状态。APrompt 可以在一次框选后选择截图或录屏，并把捕捉到的媒体送进同一套反推工作流。
 
@@ -103,17 +85,11 @@ APrompt 最重要的能力，不是让你为了使用 AI 先打开 APrompt，而
 
 这条链路让“我刚刚看到一个很好的东西”尽可能快地变成“我已经留下它，并且知道它为什么好”。
 
-[查看截图录屏演示 MP4](assets/demos/capture.mp4)
+[播放器未出现？直接打开截图录屏演示](https://github.com/user-attachments/assets/9d8bfc6b-f703-4ae0-8f73-744c75a82162)
 
 ### 4. 资产库调用：不离开输入框，找到以前的自己
 
-<p align="center">
-  <a href="assets/demos/library-call.mp4">
-    <img src="assets/demos/library-call-cover.png" width="100%" alt="点击播放 APrompt 外部资产库调用演示">
-  </a>
-</p>
-
-<p align="center"><strong>▶ 点击画面播放真实演示</strong></p>
+https://github.com/user-attachments/assets/af22a287-55b1-4b5e-a767-be7a43fc8743
 
 反推和整理的意义，不只是得到一次结果，更是让它以后还能被找到。
 
@@ -121,7 +97,7 @@ APrompt 最重要的能力，不是让你为了使用 AI 先打开 APrompt，而
 
 这让资产库不是一个需要专门维护的仓库，而是随时可以进入创作现场的第二层记忆。
 
-[查看资产库调用演示 MP4](assets/demos/library-call.mp4)
+[播放器未出现？直接打开资产库调用演示](https://github.com/user-attachments/assets/af22a287-55b1-4b5e-a767-be7a43fc8743)
 
 ---
 
