@@ -55,8 +55,6 @@ https://github.com/user-attachments/assets/994a9ed3-e67b-4a72-9a23-396e1060fcac
 
 > 拖选本身就是一次明确确认。APrompt 不需要常驻偷听你的键盘内容，也不会把未选中的文本当成任务。
 
-[播放器未出现？直接打开智能选中演示](https://github.com/user-attachments/assets/994a9ed3-e67b-4a72-9a23-396e1060fcac)
-
 ### 2. 智能拖拽：把参考直接拖进创作链路
 
 https://github.com/user-attachments/assets/76cdfdd3-3925-4867-a637-59aa31450ff9
@@ -69,8 +67,6 @@ https://github.com/user-attachments/assets/76cdfdd3-3925-4867-a637-59aa31450ff9
 - **结果入库**：生成完成后选择真实文件夹，把原素材与结果交回本地资产库，而不是停在一个用完即关的聊天窗口里。
 
 智能拖拽适合“我手里已经有东西，但还不知道怎样把它变成下一步”的时刻。
-
-[播放器未出现？直接打开智能拖拽演示](https://github.com/user-attachments/assets/76cdfdd3-3925-4867-a637-59aa31450ff9)
 
 ### 3. 截图与录屏：正在发生的画面，也是参考
 
@@ -85,8 +81,6 @@ https://github.com/user-attachments/assets/9d8bfc6b-f703-4ae0-8f73-744c75a82162
 
 这条链路让“我刚刚看到一个很好的东西”尽可能快地变成“我已经留下它，并且知道它为什么好”。
 
-[播放器未出现？直接打开截图录屏演示](https://github.com/user-attachments/assets/9d8bfc6b-f703-4ae0-8f73-744c75a82162)
-
 ### 4. 资产库调用：不离开输入框，找到以前的自己
 
 https://github.com/user-attachments/assets/af22a287-55b1-4b5e-a767-be7a43fc8743
@@ -96,8 +90,6 @@ https://github.com/user-attachments/assets/af22a287-55b1-4b5e-a767-be7a43fc8743
 通过全局快捷键，可以在当前输入框旁边打开轻量资产库：搜索提示词、参考资料或个人上下文，预览后直接写入当前 App。成功写回的内容会进入真实“最近使用”，常用资产越用越顺手。
 
 这让资产库不是一个需要专门维护的仓库，而是随时可以进入创作现场的第二层记忆。
-
-[播放器未出现？直接打开资产库调用演示](https://github.com/user-attachments/assets/af22a287-55b1-4b5e-a767-be7a43fc8743)
 
 ---
 
