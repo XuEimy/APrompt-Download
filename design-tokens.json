@@ -1,0 +1,16 @@
+{
+  "color": {
+    "primary": "#315ED8",
+    "accent": "#F06449",
+    "bg": "#F5F0E7",
+    "fg": "#171816",
+    "muted": "#716E67"
+  },
+  "font": {
+    "display": "Bricolage Grotesque, PingFang SC, sans-serif",
+    "body": "PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif"
+  },
+  "button": { "height": "48px", "radius": "12px" },
+  "card": { "definition": "border", "radius": "20px" },
+  "motion": { "strength": "crisp", "entry": "700ms" }
+}
