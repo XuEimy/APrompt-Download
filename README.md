@@ -40,7 +40,7 @@ APrompt 最重要的能力，不是让你为了使用 AI 先打开 APrompt，而
 
 ### 1. 智能选中：选中文字，能力就在旁边
 
-https://github.com/user-attachments/assets/994a9ed3-e67b-4a72-9a23-396e1060fcac
+https://github.com/user-attachments/assets/9d8bfc6b-f703-4ae0-8f73-744c75a82162
 
 在任意 App 中拖选一段文字，APrompt 会在选区附近出现。无需先复制内容、寻找聊天窗口，再解释“我刚才选中的是什么”。
 
@@ -70,7 +70,7 @@ https://github.com/user-attachments/assets/76cdfdd3-3925-4867-a637-59aa31450ff9
 
 ### 3. 截图与录屏：正在发生的画面，也是参考
 
-https://github.com/user-attachments/assets/9d8bfc6b-f703-4ae0-8f73-744c75a82162
+https://github.com/user-attachments/assets/994a9ed3-e67b-4a72-9a23-396e1060fcac
 
 有些参考没有下载按钮：网页上的动效、软件里的交互、正在播放的视频、屏幕上的临时状态。APrompt 可以在一次框选后选择截图或录屏，并把捕捉到的媒体送进同一套反推工作流。
 
