@@ -9,13 +9,23 @@
 <p align="center">把你说不清的喜欢，反推成下一次创作的起点。</p>
 
 <p align="center">
-  <a href="https://textbox-ai.com/download"><img alt="下载 macOS 版" src="https://img.shields.io/badge/下载-macOS_版-315ED8?style=for-the-badge&logo=apple&logoColor=white"></a>
-  <a href="https://textbox-ai.com/help"><img alt="查看使用帮助" src="https://img.shields.io/badge/查看-使用帮助-F06449?style=for-the-badge"></a>
+  <a href="https://www.textbox-ai.com"><img alt="访问 APrompt 产品官网" src="https://img.shields.io/badge/产品官网-www.textbox--ai.com-7C3AED?style=for-the-badge&logo=safari&logoColor=white"></a>
+  <a href="https://www.textbox-ai.com/download"><img alt="下载 macOS 版" src="https://img.shields.io/badge/下载-macOS_版-315ED8?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://www.textbox-ai.com/help"><img alt="查看使用帮助" src="https://img.shields.io/badge/查看-使用帮助-F06449?style=for-the-badge"></a>
 </p>
+
+<p align="center"><strong>产品官网：</strong> <a href="https://www.textbox-ai.com"><strong>www.textbox-ai.com</strong></a></p>
 
 > **macOS 下载提示**：当前安装包尚未取得 Apple 公证。首次打开如被 macOS 阻止，请前往“系统设置 → 隐私与安全”，滚动到页面底部，点击“仍要打开”，再按系统提示确认。官网会在下载前再次显示这项提示。
 
 <img src="assets/story/before-the-model.png" width="100%" alt="设计师将散乱参考反推成结构化创作上下文">
+
+## 快速入口
+
+| [🌐 产品官网](https://www.textbox-ai.com) | [ 下载 macOS 版](https://www.textbox-ai.com/download) | [✨ 核心功能](#核心入口外部弹窗) | [🧑‍🎨 87 天故事](#一个设计师的-87-天) | [📖 使用帮助](https://www.textbox-ai.com/help) |
+|:---:|:---:|:---:|:---:|:---:|
+
+> **第一次了解 APrompt？** 前往 [**产品官网 www.textbox-ai.com**](https://www.textbox-ai.com) 查看完整产品介绍、使用指南、版本信息与官方下载入口。
 
 ## 在人与模型沟通之前
 
@@ -29,6 +39,8 @@
 APrompt 处理的是按下发送键之前的部分：**捕捉参考、反推结构、组织上下文、调用自己的资产，再把准备好的表达交给任意模型。**
 
 它不是另一个聊天机器人，也不只是一个提示词收藏夹。它更像一层长期待在 macOS 上的创作工作层——需要时出现在当前工作现场，结束后把结果送回你的资产库。
+
+完整产品介绍与最新功能请访问 [**APrompt 产品官网：www.textbox-ai.com**](https://www.textbox-ai.com)。
 
 ---
 
@@ -256,21 +268,23 @@ APrompt 支持多种模型来源，用户可以根据效率、成本和隐私需
 
 产品分析不上传正文、提示词、模型输出、剪贴板、文件名、文件路径或原始 URL。业务功能不会等待埋点；异常时宁可丢弃分析事件，也不能让创作体验卡住。
 
-更多说明请查看 [隐私政策](https://textbox-ai.com/privacy) 与 [使用帮助](https://textbox-ai.com/help)。
+更多说明请查看 [隐私政策](https://www.textbox-ai.com/privacy) 与 [使用帮助](https://www.textbox-ai.com/help)。
 
 ---
 
 ## 获取 APrompt
 
 <p align="center">
-  <a href="https://textbox-ai.com/download"><img alt="下载 macOS 版" src="https://img.shields.io/badge/前往官网下载-APrompt_for_macOS-315ED8?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://www.textbox-ai.com"><img alt="访问 APrompt 产品官网" src="https://img.shields.io/badge/产品官网-www.textbox--ai.com-7C3AED?style=for-the-badge&logo=safari&logoColor=white"></a>
+  <a href="https://www.textbox-ai.com/download"><img alt="下载 macOS 版" src="https://img.shields.io/badge/前往官网下载-APrompt_for_macOS-315ED8?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>
 
-- [下载 APrompt](https://textbox-ai.com/download)
-- [查看更新记录](https://textbox-ai.com/changelog)
-- [使用帮助](https://textbox-ai.com/help)
-- [隐私政策](https://textbox-ai.com/privacy)
-- [提交反馈](https://textbox-ai.com/feedback)
+- [访问 APrompt 产品官网](https://www.textbox-ai.com)
+- [下载 APrompt](https://www.textbox-ai.com/download)
+- [查看更新记录](https://www.textbox-ai.com/changelog)
+- [使用帮助](https://www.textbox-ai.com/help)
+- [隐私政策](https://www.textbox-ai.com/privacy)
+- [提交反馈](https://www.textbox-ai.com/feedback)
 
 ### 系统与分发
 
