@@ -1,0 +1,37 @@
+name: Publish film player
+on:
+  push:
+    branches: [main]
+    paths: ['cinema/**', 'assets/films/*.jpg', 'assets/aprompt-app-icon.png', '.github/workflows/films.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - name: Prepare player and original films
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p site/assets/films site/media
+          cp cinema/index.html site/
+          cp assets/films/*.jpg site/assets/films/
+          cp assets/aprompt-app-icon.png site/assets/
+          gh release download promo-films -p APrompt-promo-1080p60.mp4 -O site/media/product.mp4
+          gh release download promo-films -p APrompt-eight-dimensions-1080p60.mp4 -O site/media/eight.mp4
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
