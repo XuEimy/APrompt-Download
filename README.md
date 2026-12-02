@@ -2,7 +2,7 @@
 
 <p align="center"><strong>Mac 上的创作参考库。</strong>收下喜欢的图像，拆出光线、构图和材质，把自己的判断留给下一次创作。</p>
 
-<p align="center"><a href="https://textbox-ai.com/?download=1"><strong>下载 macOS 版 ↗</strong></a>　 ·　 <a href="https://textbox-ai.com/">产品官网</a>　 ·　 <a href="https://mp.weixin.qq.com/s/TIut4W7FIylpBncUIXKUVw">公众号首发文章</a></p>
+<p align="center"><a href="https://textbox-ai.com/?download=1"><strong>下载 macOS 版 ↗</strong></a>　 ·　 <a href="https://textbox-ai.com/">产品官网</a>　 ·　 <a href="docs/wechat-launch/README.md">公众号首发全文</a></p>
 
 <a href="https://xueimy.github.io/APrompt-Download/?play=1"><img src="assets/films/eight-dimensions.webp" width="100%" alt="APrompt 产品宣传片，《八个维度》116 秒无声循环版。点击打开有声播放器。"></a>
 
@@ -50,4 +50,4 @@
 
 **作者手记**　最早，Eimy 只想让一个小窗口出现在正在编辑的文本旁边。[读《一个设计师的 87 天》](docs/design-story.md)
 
-[公众号 · 别再对 AI 说「高级一点」了](https://mp.weixin.qq.com/s/TIut4W7FIylpBncUIXKUVw)　·　[影片原文件](https://github.com/XuEimy/APrompt-Download/releases/tag/promo-films)　·　[权利说明](NOTICE.md)
+[首发全文 · 别再对 AI 说「高级一点」了](docs/wechat-launch/README.md)　·　[按原排版阅读，含视频](https://xueimy.github.io/APrompt-Download/article/)　·　[影片原文件](https://github.com/XuEimy/APrompt-Download/releases/tag/promo-films)　·　[权利说明](NOTICE.md)
