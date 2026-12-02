@@ -20,15 +20,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - name: Prepare player and original films
+      - name: Prepare player and film
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p site/assets/films site/media
           cp cinema/index.html site/
-          cp assets/films/*.jpg site/assets/films/
+          cp assets/films/eight-dimensions.jpg site/assets/films/
           cp assets/aprompt-app-icon.png site/assets/
-          gh release download promo-films -p APrompt-promo-1080p60.mp4 -O site/media/product.mp4
           gh release download promo-films -p APrompt-eight-dimensions-1080p60.mp4 -O site/media/eight.mp4
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -4,9 +4,9 @@
 
 <p align="center"><a href="https://textbox-ai.com/?download=1"><strong>下载 macOS 版 ↗</strong></a>　 ·　 <a href="https://textbox-ai.com/">产品官网</a>　 ·　 <a href="https://mp.weixin.qq.com/s/TIut4W7FIylpBncUIXKUVw">公众号首发文章</a></p>
 
-<a href="https://xueimy.github.io/APrompt-Download/?film=product&amp;play=1"><img src="assets/films/aprompt.webp" width="100%" alt="APrompt 产品宣传片，80 秒无声循环版。点击打开有声播放器。"></a>
+<a href="https://xueimy.github.io/APrompt-Download/?play=1"><img src="assets/films/eight-dimensions.webp" width="100%" alt="APrompt 产品宣传片，《八个维度》116 秒无声循环版。点击打开有声播放器。"></a>
 
-<p align="center"><strong>APrompt 产品宣传片</strong>　01:20　 ·　 <a href="https://xueimy.github.io/APrompt-Download/?film=product&amp;play=1"><strong>▶ 有声播放</strong></a>　 ·　 <a href="https://github.com/XuEimy/APrompt-Download/releases/download/promo-films/APrompt-promo-4K60.mp4">下载 4K 原片</a></p>
+<p align="center"><strong>APrompt 宣传片《八个维度》</strong>　01:56　 ·　 <a href="https://xueimy.github.io/APrompt-Download/?play=1"><strong>▶ 有声播放</strong></a>　 ·　 <a href="https://github.com/XuEimy/APrompt-Download/releases/download/promo-films/APrompt-eight-dimensions-1080p60.mp4">下载 1080p60 原片</a></p>
 
 ---
 
@@ -14,9 +14,7 @@
 
 把图片拖到屏幕边缘。看完 APrompt 的分析，你可以只留下对这次设计有用的一句：**「保留右侧的硬光和大面积留白，主体换成我的产品。」** 把这句话和原图放进同一个项目。下次做海报，直接在输入框旁边调出来，改掉主体就能接着用。
 
-<a href="https://xueimy.github.io/APrompt-Download/?film=eight&amp;play=1"><img src="assets/films/eight-dimensions.jpg" width="100%" alt="《八个维度》影片画面，点击播放"></a>
-
-<p align="center"><strong>八个维度</strong>　01:56　 ·　 <a href="https://xueimy.github.io/APrompt-Download/?film=eight&amp;play=1">▶ 播放演示</a>　 ·　 <a href="https://textbox-ai.com/scenarios/describe-visual-reference">读参考图使用示例</a></p>
+[读参考图使用示例](https://textbox-ai.com/scenarios/describe-visual-reference)
 
 ## 功能实录
 
